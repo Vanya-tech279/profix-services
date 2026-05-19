@@ -111,10 +111,8 @@ http://localhost:3000
 
 # 🌐 GitHub Repository
 
-Replace with your actual repository link:
-
 ```bash
-https://github.com/yourusername/profix-services
+https://github.com/Vanya-tech279/profix-services
 ```
 
 ---
