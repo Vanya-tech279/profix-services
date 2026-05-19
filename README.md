@@ -55,7 +55,7 @@ app/
 ## Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/profix-services.git
+git clone   https://github.com/Vanya-tech279/profix-services
 ```
 
 ## Navigate into the project
